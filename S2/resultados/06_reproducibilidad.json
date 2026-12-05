@@ -1,0 +1,19 @@
+{
+  "base_sha256": "6875521acbf5b44ee9f2c2164a123239a18a9d3d309370e785fbff897ec30296",
+  "n": 30000,
+  "default_n": 6636,
+  "seed": 42,
+  "bootstrap": 20000,
+  "permutaciones": 20000,
+  "carteras_por_escenario": 100000,
+  "clientes_cartera": 1000,
+  "umbral": 250,
+  "rho_estres": 0.01,
+  "versiones": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.1",
+    "matplotlib": "3.10.7"
+  },
+  "python": "3.11.18"
+}

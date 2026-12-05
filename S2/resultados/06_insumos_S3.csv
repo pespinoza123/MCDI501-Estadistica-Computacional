@@ -1,0 +1,5 @@
+insumo,valor,recomendacion
+Tasa de incumplimiento,0.2212,Calibración de escenarios; no extrapolar fuera de la muestra.
+Límite: diferencia 1−0,-48543.5922862,Sentido robusto; reportar magnitud y sensibilidad.
+Edad: d de S1,0.0334671671584,Efecto pequeño; no priorizar por p nominal.
+VIF máximo de facturas,16.5595823502,Revisar redundancia antes de modelar.
