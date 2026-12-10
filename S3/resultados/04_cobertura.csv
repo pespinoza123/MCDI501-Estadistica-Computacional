@@ -1,0 +1,17 @@
+estrategia,particion,variable,n_filas,imputados,faltantes_remanentes
+casos_disponibles,train,LIMIT_BAL,21000,0,2522
+casos_disponibles,train,BILL_AMT1,21000,0,2522
+casos_disponibles,test,LIMIT_BAL,9000,0,1078
+casos_disponibles,test,BILL_AMT1,9000,0,1078
+eliminacion,train,LIMIT_BAL,16261,0,0
+eliminacion,train,BILL_AMT1,16261,0,0
+eliminacion,test,LIMIT_BAL,6974,0,0
+eliminacion,test,BILL_AMT1,6974,0,0
+mediana,train,LIMIT_BAL,21000,2522,0
+mediana,train,BILL_AMT1,21000,2522,0
+mediana,test,LIMIT_BAL,9000,1078,0
+mediana,test,BILL_AMT1,9000,1078,0
+regresion,train,LIMIT_BAL,21000,2522,0
+regresion,train,BILL_AMT1,21000,2522,0
+regresion,test,LIMIT_BAL,9000,1078,0
+regresion,test,BILL_AMT1,9000,1078,0

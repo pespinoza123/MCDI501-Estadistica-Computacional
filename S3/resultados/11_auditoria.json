@@ -1,0 +1,61 @@
+{
+  "sha256": "6875521acbf5b44ee9f2c2164a123239a18a9d3d309370e785fbff897ec30296",
+  "n": 30000,
+  "default": 6636,
+  "train_n": 21000,
+  "test_n": 9000,
+  "train_pos": 4645,
+  "test_pos": 1991,
+  "pesos": [
+    0.6420055029043106,
+    2.2604951560818085
+  ],
+  "seed": 42,
+  "boot_seed": 45,
+  "boot_replicas": 2000,
+  "boot_validas": 1990,
+  "boot_no_convergentes": [
+    277,
+    655,
+    943,
+    989,
+    1075,
+    1433,
+    1611,
+    1748,
+    1765,
+    1772
+  ],
+  "final": "M3",
+  "modelos": {
+    "M1": [
+      "PAY_0",
+      "LIMIT_BAL",
+      "PAY_AMT1",
+      "BILL_AMT1"
+    ],
+    "M2": [
+      "PAY_0",
+      "LIMIT_BAL",
+      "PAY_AMT1",
+      "BILL_AMT1",
+      "PAY_2",
+      "AGE",
+      "PAY_AMT2",
+      "PAY_AMT6"
+    ],
+    "M3": [
+      "PAY_0",
+      "LIMIT_BAL",
+      "PAY_2",
+      "PAY_AMT2"
+    ]
+  },
+  "umbral": 0.5,
+  "n_test_comun": 6974,
+  "n_cook_mayor_4_n": 1530,
+  "n_influencia_sens": 210,
+  "py": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3"
+}
