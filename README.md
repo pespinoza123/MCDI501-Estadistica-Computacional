@@ -1,17 +1,95 @@
-# Evidencias de la Sumativa 2
-Abrir el [README del proyecto](../README.md) para ejecución e instalación.
+# MCDI501 – Estadística Computacional para la Toma de Decisiones
 
-| Criterio | Puntos | Evidencia en resultados y figuras |
-| --- | ---: | --- |
-| Bootstrap | 18 | 01_intervalos, 01_remuestras_bootstrap y figura 01. Tres IC clásicos de S1 y dos referencias nuevas comparables. |
-| Permutación | 15 | 02_permutacion, 02_distribucion_nula y figura 02. Welch bilateral, corrección de conteo y resolución del p. |
-| Correlaciones | 6 | 03_correlaciones, 03_remuestras_correlaciones y figura 03. Cinco pares, Spearman y estabilidad. |
-| Monte Carlo | 24 | 04_resumen_mc, 04_convergencia, figuras 04–05 y datos_sinteticos. Convergencia, contraste analítico y estrés. |
-| Robustez | 15 | Archivos 05_*, figura 06. Vallas, winsorización, recorte, influencia y escenarios de faltantes. |
-| Handoff a S3 | 9 | 06_insumos_S3, 06_vif_facturas, 06_reproducibilidad e informe. |
-| **Total** | **87** | |
+## Proyecto final integrado
 
-- `LI` y `LS`: límites inferior y superior; `B`: remuestras; `P`: permutaciones; `M`: iteraciones por escenario; `MCSE`: error estándar Monte Carlo. `DEFAULT=1`: incumplió.
-- Diferencias de límite siempre en el sentido «incumplió menos no incumplió». Montos en nuevos dólares taiwaneses (NT$).
-- Los intervalos están al 95%. Para el diagnóstico de límites extremos, una cota de escenario no es un intervalo de confianza. Las significaciones no se interpretan como efectos causales.
-- Los CSV usan punto decimal para reproducibilidad. Los archivos `.csv.gz` se leen directamente con pandas.
+**Título:** Factores asociados al incumplimiento de pago de tarjetas de crédito.
+
+- Universidad Andrés Bello (UNAB).
+- Magíster en Ciencia de Datos e Inteligencia Artificial.
+- Estudiante: Pamela Espinoza Díaz.
+- Grupo: 9.
+- Profesor: Jean Paul Maidana González.
+- Año: 2026.
+
+## 1. Objetivo del proyecto
+
+Identificar los factores asociados al incumplimiento de pago mediante técnicas de inferencia estadística, simulación computacional y modelamiento predictivo, evaluando el impacto de los datos faltantes y la estabilidad de los resultados.
+
+## 2. Dataset
+
+Default of Credit Card Clients – UCI Machine Learning Repository.
+
+- 30.000 clientes.
+- 6.636 incumplimientos.
+- Tasa de incumplimiento: 22,12 %.
+- Variable objetivo: DEFAULT.
+- Datos faltantes artificiales mediante mecanismo MCAR.
+
+## 3. Etapas del proyecto
+
+| Etapa | Contenido | Acceso |
+|---|---|---|
+| S1 | Análisis exploratorio e inferencia estadística | [Sumativa 1](./S1/) |
+| S2 | Bootstrap, permutación, Monte Carlo y robustez | [Sumativa 2](./S2/) |
+| S3 | Imputación, regresión logística y evaluación predictiva | [Sumativa 3](./S3/) |
+
+## 4. Principales resultados
+
+| Indicador | Resultado |
+|---|---:|
+| Tasa de incumplimiento | 22,12 % |
+| Diferencia promedio del límite de crédito | -48.544 NT$ |
+| Incremento del riesgo bajo estrés simulado | 15,4 veces |
+| R² de imputación de factura | 0,926 |
+| R² de imputación del límite | 0,191 |
+| VIF máximo del modelo final | 1,81 |
+| AUC del modelo M3 | 0,7523 |
+| Exactitud | 77,38 % |
+| Precisión | 49,00 % |
+| Recall | 55,10 % |
+| F1-score | 0,519 |
+| Réplicas bootstrap válidas | 1.990 de 2.000 |
+
+## 5. Evidencias de la Sumativa 3
+
+| Criterio | Puntaje máximo | Evidencia |
+|---|---:|---|
+| Imputación y datos faltantes | 21 | Comparación de tres estrategias |
+| Regresión logística | 30 | Modelos M1, M2 y M3 |
+| Estabilidad y bootstrap | 30 | Coeficientes, odds ratios e intervalos |
+| Impacto de la imputación | 9 | Comparación del desempeño predictivo |
+| Informe integrado | 9 | Informe técnico final |
+| Presentación | 9 | Presentación de resultados |
+| Total | 108 | |
+
+## 6. Archivos de la entrega final
+
+- [Notebook Sumativa 3](./S3/Sumativa3.ipynb)
+- [Código Python](./S3/analisis.py)
+- [Resultados estadísticos](./S3/resultados/)
+- [Gráficos y visualizaciones](./S3/figuras/)
+- [Informe técnico](./S3/informe/)
+- [Presentación PowerPoint](./S3/presentacion/)
+- [Documentación S3](./S3/README.md)
+
+## 7. Reproducibilidad
+
+Instalar las dependencias del proyecto:
+
+    pip install -r requirements.txt
+
+Ejecutar los notebooks respetando el orden S1, S2 y S3.
+
+Se conserva la base procesada original, las semillas y la trazabilidad de los resultados. La imputación y el preprocesamiento se ajustan utilizando los datos de entrenamiento.
+
+## 8. Limitaciones
+
+Los resultados corresponden a una base histórica de Taiwán del año 2005. Las asociaciones estadísticas no implican causalidad ni permiten extrapolar directamente los resultados a otras poblaciones.
+
+El modelo constituye una herramienta de apoyo a la toma de decisiones y requiere validación externa antes de su aplicación real.
+
+## 9. Referencia del dataset
+
+Yeh, I.-C. (2009). Default of credit card clients.
+UCI Machine Learning Repository.
+https://doi.org/10.24432/C55S3H
