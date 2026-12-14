@@ -93,3 +93,7 @@ El modelo constituye una herramienta de apoyo a la toma de decisiones y requiere
 Yeh, I.-C. (2009). Default of credit card clients.
 UCI Machine Learning Repository.
 https://doi.org/10.24432/C55S3H
+
+## Presentación audiovisual – Sumativa 3
+
+[Ver video de exposición final](https://youtu.be/EKgR334sRs8)
